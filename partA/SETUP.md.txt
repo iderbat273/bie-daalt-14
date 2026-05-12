@@ -1,0 +1,16 @@
+# API Setup
+
+## Chosen API
+JSONPlaceholder
+
+## Brief
+Fake REST API for testing and prototyping.
+
+## Base URL
+https://jsonplaceholder.typicode.com
+
+## Authentication
+No authentication required.
+
+## Why chosen
+Easy CRUD testing with predictable JSON responses.
